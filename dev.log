@@ -1,0 +1,16 @@
+
+> dev
+> next dev
+
+Watchpack Error (watcher): Error: EACCES: permission denied, watch '/etc/credstore'
+Watchpack Error (watcher): Error: EACCES: permission denied, watch '/etc/credstore.encrypted'
+Watchpack Error (watcher): Error: EACCES: permission denied, watch '/home/ubuntu'
+Watchpack Error (watcher): Error: EACCES: permission denied, watch '/root/.ssh'
+Watchpack Error (watcher): Error: EACCES: permission denied, watch '/root/.launchpadlib'
+Watchpack Error (watcher): Error: EACCES: permission denied, watch '/run/docker'
+Watchpack Error (watcher): Error: EACCES: permission denied, watch '/run/containerd'
+Watchpack Error (watcher): Error: EACCES: permission denied, watch '/run/sudo'
+Watchpack Error (watcher): Error: EACCES: permission denied, watch '/opt/containerd'
+Watchpack Error (watcher): Error: EACCES: permission denied, watch '/tmp/systemd-private-4aae7f0e9eab45adb18c6d211381005e-systemd-logind.service-xUMy2h'
+Watchpack Error (watcher): Error: EACCES: permission denied, watch '/tmp/systemd-private-4aae7f0e9eab45adb18c6d211381005e-systemd-timesyncd.service-pErmXo'
+Watchpack Error (watcher): Error: EACCES: permission denied, watch '/tmp/systemd-private-4aae7f0e9eab45adb18c6d211381005e-systemd-resolved.service-QM7QnS'
